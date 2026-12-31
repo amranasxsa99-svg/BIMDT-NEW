@@ -1,0 +1,309 @@
+{
+  "snapshot_metadata": {
+    "app_title": "BIMDT ইআরপি — একাডেমিক ও অর্থ প্রশাসন",
+    "institution": {
+      "nameBangla": "ভৈরব ইনস্টিটিউট অব মেডিকেল এন্ড ডেন্টাল টেকনোলজি",
+      "nameEnglish": "BHAIRAB INSTITUTE OF MEDICAL & DENTAL TECHNOLOGY",
+      "address": "লক্ষ্মীপুর, ভৈরব, কিশোরগঞ্জ",
+      "mobile": "01333-365590",
+      "email": "info@bimdt.edu.bd",
+      "established": "2017"
+    },
+    "backup_date": "17-10-2026",
+    "state_type": "PRE_RESET_COMPLETE_STATE",
+    "active_user": {
+      "name": "ডা. মোস্তাফিজুর রহমান",
+      "phone": "01333-365590",
+      "role": "মেডিকেল ও ডেন্টাল প্রশাসন",
+      "auth_status": "AUTHENTICATED"
+    }
+  },
+  "tables": {
+    "bimdt_institute_settings": {
+      "nameBangla": "ভৈরব ইনস্টিটিউট অব মেডিকেল এন্ড ডেন্টাল টেকনোলজি",
+      "nameEnglish": "BHAIRAB INSTITUTE OF MEDICAL & DENTAL TECHNOLOGY",
+      "address": "লক্ষ্মীপুর, ভৈরব, কিশোরগঞ্জ",
+      "mobile": "01333-365590",
+      "email": "info@bimdt.edu.bd",
+      "logoUrl": ""
+    },
+    "bimdt_system_auth_user": {
+      "userId": "ADMIN-01",
+      "name": "ডা. মোস্তাফিজুর রহমান",
+      "mobile": "01333-365590",
+      "role": "মেডিকেল ও ডেন্টাল প্রশাসন",
+      "designation": "প্রশাসনিক প্রধান"
+    },
+    "bimdt_curriculum_courses": [
+      {
+        "id": "CRS-01",
+        "name": "ডিপ্লোমা ইন ল্যাবরেটরি মেডিসিন",
+        "duration": "৪ বছর",
+        "totalContractFee": 344000
+      },
+      {
+        "id": "CRS-02",
+        "name": "ডিপ্লোমা ইন ডেন্টাল টেকনোলজি",
+        "duration": "৪ বছর",
+        "totalContractFee": 344000
+      },
+      {
+        "id": "CRS-03",
+        "name": "ডিপ্লোমা ইন নার্সিং সায়েন্স এন্ড মিডওয়াইফারি",
+        "duration": "৩ বছর",
+        "totalContractFee": 280000
+      },
+      {
+        "id": "CRS-04",
+        "name": "বিএসসি ইন নার্সিং (বেসিক)",
+        "duration": "৪ বছর",
+        "totalContractFee": 420000
+      },
+      {
+        "id": "CRS-05",
+        "name": "ডিপ্লোমা ইন ফার্মেসি",
+        "duration": "৩ বছর",
+        "totalContractFee": 240000
+      },
+      {
+        "id": "CRS-06",
+        "name": "ডিপ্লোমা ইন রেডিওলজি এন্ড ইমেজিং",
+        "duration": "৪ বছর",
+        "totalContractFee": 344000
+      },
+      {
+        "id": "CRS-07",
+        "name": "ডিপ্লোমা ইন ফিজিওথেরাপি",
+        "duration": "৪ বছর",
+        "totalContractFee": 344000
+      },
+      {
+        "id": "CRS-08",
+        "name": "কমিউনিটি প্যারামেডিক",
+        "duration": "২ বছর",
+        "totalContractFee": 160000
+      },
+      {
+        "id": "CRS-09",
+        "name": "ডিপ্লোমা ইন মিডওয়াইফারি",
+        "duration": "৩ বছর",
+        "totalContractFee": 260000
+      },
+      {
+        "id": "CRS-10",
+        "name": "পোস্ট বেসিক বিএসসি ইন নার্সিং",
+        "duration": "২ বছর",
+        "totalContractFee": 190000
+      },
+      {
+        "id": "CRS-11",
+        "name": "ডিপ্লোমা ইন অপটোমেট্রি",
+        "duration": "৪ বছর",
+        "totalContractFee": 320000
+      },
+      {
+        "id": "CRS-12",
+        "name": "ডিপ্লোমা ইন এনেস্থেশিয়া টেকনোলজি",
+        "duration": "৩ বছর",
+        "totalContractFee": 290000
+      },
+      {
+        "id": "CRS-13",
+        "name": "ডিপ্লোমা ইন কার্ডিয়াক কেয়ার",
+        "duration": "৩ বছর",
+        "totalContractFee": 310000
+      },
+      {
+        "id": "CRS-14",
+        "name": "ডিপ্লোমা ইন ডায়ালাইসিস টেকনোলজি",
+        "duration": "৩ বছর",
+        "totalContractFee": 310000
+      },
+      {
+        "id": "CRS-15",
+        "name": "ডিপ্লোমা ইন ওটি টেকনোলজি",
+        "duration": "৩ বছর",
+        "totalContractFee": 290000
+      },
+      {
+        "id": "CRS-16",
+        "name": "ডিপ্লোমা ইন ব্লাড ট্রান্সফিউশন",
+        "duration": "৩ বছর",
+        "totalContractFee": 300000
+      },
+      {
+        "id": "CRS-17",
+        "name": "ডিপ্লোমা ইন মেডিকেল রেকর্ড ম্যানেজমেন্ট",
+        "duration": "২ বছর",
+        "totalContractFee": 140000
+      },
+      {
+        "id": "CRS-18",
+        "name": "ডিপ্লোমা ইন ক্লিনিক্যাল সাইকোলজি টেকনোলজি",
+        "duration": "৩ বছর",
+        "totalContractFee": 270000
+      }
+    ],
+    "bimdt_student_profiles": [
+      {
+        "id": "STU-2026-L002",
+        "name": "আদিবা সুলতানা",
+        "course": "ডিপ্লোমা ইন ল্যাবরেটরি",
+        "batch": "১৬তম",
+        "regNo": "REG-2026-6002",
+        "semester": "১ম সেমিস্টার",
+        "tenure_status": "বর্ধিত মেয়াদী (ইয়ার ড্রপ)",
+        "fourYearContractFee": 344000,
+        "fourYearRemainingBalance": 46000
+      }
+    ],
+    "bimdt_student_ledger_vouchers": [
+      {
+        "voucherNo": "INC-4469",
+        "challanNo": "MR-8314",
+        "paymentDate": "2026-10-08",
+        "paymentMethod": "নগদ (Cash)",
+        "studentId": "STU-2026-L002",
+        "studentName": "আদিবা সুলতানা",
+        "sectorName": "মাসিক বেতন",
+        "feeType": "রিকারিং চুক্তি",
+        "collectedAmount": 2000,
+        "previousDue": 344000,
+        "currentRemainingDue": 311335
+      },
+      {
+        "voucherNo": "INC-4471",
+        "challanNo": "",
+        "paymentDate": "14-10-2026",
+        "paymentMethod": "নগদ (Cash)",
+        "studentId": "STU-2026-L002",
+        "studentName": "আদিবা সুলতানা",
+        "sectorName": "মাসিক বেতন",
+        "feeType": "চার বছরের চুক্তির ফি",
+        "collectedAmount": 0,
+        "previousDue": 46000,
+        "currentRemainingDue": 46000
+      }
+    ],
+    "bimdt_store_inventory": [
+      {
+        "id": "FUR-01",
+        "itemCode": "FUR-01",
+        "itemName": "শিক্ষার্থী হাই-বেঞ্চ ও লো-বেঞ্চ সেট",
+        "category": "ক্লাসরুম ও অফিস ফার্নিচার",
+        "openingBalance": 32,
+        "receivedQuantity": 18,
+        "previousStock": 32,
+        "distributedQuantity": 5,
+        "damagedQuantity": 0,
+        "unit": "সেট",
+        "estimatedValue": 157500,
+        "remarks": "পর্যাপ্ত মজুদ ও স্বাভাবিক"
+      },
+      {
+        "id": "STA-04",
+        "itemCode": "STA-04",
+        "itemName": "অফিসিয়াল A4 সাইজ কাগজ (রিম)",
+        "category": "ব্যবহারিক ও অফিস স্টেশনারী",
+        "openingBalance": 12,
+        "receivedQuantity": 5,
+        "previousStock": 12,
+        "distributedQuantity": 4,
+        "damagedQuantity": 0,
+        "unit": "রিম",
+        "estimatedValue": 5040,
+        "remarks": "স্বল্প স্টক সতর্কতা"
+      },
+      {
+        "id": "ELE-12",
+        "itemCode": "ELE-12",
+        "itemName": "LED টিউব লাইট (১৮ ওয়াট)",
+        "category": "ইলেকট্রিক ও লাইটিং সামগ্রী",
+        "openingBalance": 8,
+        "receivedQuantity": 3,
+        "previousStock": 8,
+        "distributedQuantity": 2,
+        "damagedQuantity": 1,
+        "unit": "পিস",
+        "estimatedValue": 2240,
+        "remarks": "১টি অকেজো বিনষ্টকৃত"
+      },
+      {
+        "id": "LAB-02",
+        "itemCode": "LAB-02",
+        "itemName": "ডিজিটাল বিপি মেশিন (BP Apparatus)",
+        "category": "মেডিকেল ল্যাব ও প্র্যাকটিক্যাল সামগ্রী",
+        "openingBalance": 5,
+        "receivedQuantity": 2,
+        "previousStock": 5,
+        "distributedQuantity": 1,
+        "damagedQuantity": 0,
+        "unit": "পিস",
+        "estimatedValue": 13200,
+        "remarks": "নিয়মিত ব্যবহারে সক্রিয়"
+      }
+    ],
+    "bimdt_delivery_records": [
+      {
+        "id": "DEL-101",
+        "date": "10-10-2026",
+        "department": "ল্যাবরেটরি মেডিসিন শাখা",
+        "recipient": "ল্যাব ইনচার্জ",
+        "itemName": "ডিজিটাল বিপি মেশিন (BP Apparatus)",
+        "quantity": 1,
+        "unit": "পিস",
+        "status": "সম্পন্ন"
+      },
+      {
+        "id": "DEL-102",
+        "date": "12-10-2026",
+        "department": "প্রশাসনিক শাখা",
+        "recipient": "অফিস সহকারী",
+        "itemName": "অফিসিয়াল A4 সাইজ কাগজ (রিম)",
+        "quantity": 4,
+        "unit": "রিম",
+        "status": "সম্পন্ন"
+      }
+    ],
+    "bimdt_damaged_return_logs": [
+      {
+        "id": "DMG-01",
+        "date": "08-10-2026",
+        "itemCode": "ELE-12",
+        "itemName": "LED টিউব লাইট (১৮ ওয়াট)",
+        "quantity": 1,
+        "reason": "সার্কিট বার্ন ও অকেজো",
+        "action": "নিষ্ক্রিয় ও বিনষ্টকৃত"
+      }
+    ],
+    "bimdt_library_issue_records": [
+      {
+        "id": "LIB-001",
+        "bookTitle": "Robbins Basic Pathology",
+        "studentId": "STU-2026-L002",
+        "studentName": "আদিবা সুলতানা",
+        "issueDate": "05-10-2026",
+        "dueDate": "20-10-2026",
+        "status": "ইস্যুকৃত"
+      }
+    ],
+    "bimdt_hr_leave_records": [
+      {
+        "id": "LEV-01",
+        "employeeName": "ডা. মোস্তাফিজুর রহমান",
+        "leaveType": "নৈমিত্তিক ছুটি",
+        "days": 2,
+        "status": "অনুমোদিত"
+      }
+    ],
+    "bimdt_notice_bulletins": [
+      {
+        "id": "NOT-01",
+        "date": "14-10-2026",
+        "title": "সেমিস্টার ফাইনাল পরীক্ষার সময়সূচী ঘোষণা",
+        "target": "সকল শিক্ষার্থী ও শিক্ষক",
+        "status": "সক্রিয়"
+      }
+    ]
+  }
+}

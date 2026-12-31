@@ -1,0 +1,33 @@
+name: Build BIMDT ERP Windows EXE (64-bit, 32-bit & Portable)
+
+on:
+  push:
+    branches: ["main", "master"]
+  workflow_dispatch:
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout Source Code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install Dependencies
+        run: |
+          npm install
+          npm install -D electron electron-builder
+
+      - name: Build All 4 Windows .EXE Files
+        run: npm run dist:win
+
+      - name: Upload Ready .EXE Files for Download
+        uses: actions/upload-artifact@v4
+        with:
+          name: BIMDT-ERP-Windows-EXE-Installers
+          path: BIMDT_EXE_Release/*.exe

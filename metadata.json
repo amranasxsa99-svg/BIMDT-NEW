@@ -1,0 +1,6 @@
+{
+  "name": "BIMDT ERP - ভৈরব ইনস্টিটিউট অব মেডিকেল এন্ড ডেন্টাল টেকনোলজি",
+  "description": "ভৈরব ইনস্টিটিউট অব মেডিকেল এন্ড ডেন্টাল টেকনোলজি (লক্ষীপুর, ভৈরব, কিশোরগঞ্জ) - ক্যাম্পাস ম্যানেজমেন্ট সিস্টেম। মোবা: 01333-365590, 01711-147295 | ইমেইল: info.bimdt@gmail.com",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

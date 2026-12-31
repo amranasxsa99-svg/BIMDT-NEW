@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'SolaimanLipi', 'Nikosh', 'Kalpurush', 'Hind Siliguri', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Consolas', 'Cascadia Mono', 'Courier New', monospace;
+}
+
+@layer base {
+  :root {
+    --font-sans: 'SolaimanLipi', 'Nikosh', 'Kalpurush', 'Hind Siliguri', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    --font-mono: 'Consolas', 'Cascadia Mono', 'Courier New', monospace;
+  }
+}
+
+body {
+  font-family: 'SolaimanLipi', 'Nikosh', 'Kalpurush', 'Hind Siliguri', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.4);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.7);
+}
+
+/* Glassmorphism helpers */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.dark .glass-panel {
+  background: rgba(15, 23, 42, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Print friendly styles for report cards, hall tickets, and fee receipts */
+@media print {
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  body * {
+    visibility: hidden;
+  }
+  .print-area, .print-area * {
+    visibility: visible;
+  }
+  .print-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+  }
+  .print-watermark-overlay,
+  .print-watermark-logo-layer,
+  .print-watermark-stamp-layer,
+  .print-watermark,
+  .print-logo-watermark,
+  .print-paid-stamp,
+  .print-paid-stamp-compact,
+  .watermark,
+  .watermark-bg,
+  .watermark-text {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+  }
+}
+
+/* স্ক্রিন থেকে 'ফি কালেকশন ও লেজার' বাটন ও ফর্ম জোরপূর্বক লুকিয়ে ফেলা */
+[data-fee-hidden="true"],
+.hidden-fee-element {
+  display: none !important;
+}
+
+/* "মাল্টি-খাত ব্যয় মডিউল ও ডেবিট ভাউচার" বাটন জোরপূর্বক অদৃশ্য করা */
+[data-multi-expense-hidden="true"],
+.hidden-multi-expense-element {
+  display: none !important;
+}
+
+

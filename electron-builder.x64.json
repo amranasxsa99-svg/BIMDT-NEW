@@ -1,0 +1,60 @@
+{
+  "appId": "edu.bd.bimdt.erp",
+  "productName": "BIMDT ERP",
+  "copyright": "Copyright © 2026 BIMDT - ভৈরব ইনস্টিটিউট অব মেডিকেল এন্ড ডেন্টাল টেকনোলজি",
+  "directories": {
+    "output": "BIMDT_EXE_Release/x64",
+    "buildResources": "icons"
+  },
+  "files": [
+    "dist/**/*",
+    "!dist/downloads/*.exe",
+    "electron/**/*",
+    "database/**/*",
+    "icons/**/*",
+    "package.json"
+  ],
+  "extraResources": [
+    {
+      "from": "database/schema.sql",
+      "to": "database/schema.sql"
+    },
+    {
+      "from": "database/sql-wasm.wasm",
+      "to": "database/sql-wasm.wasm"
+    },
+    {
+      "from": "documentation",
+      "to": "documentation"
+    }
+  ],
+  "win": {
+    "icon": "icons/icon.ico",
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      },
+      {
+        "target": "portable",
+        "arch": ["x64"]
+      }
+    ]
+  },
+  "nsis": {
+    "oneClick": false,
+    "perMachine": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "BIMDT ERP",
+    "installerIcon": "icons/icon.ico",
+    "uninstallerIcon": "icons/icon.ico",
+    "installerHeaderIcon": "icons/icon.ico",
+    "deleteAppDataOnUninstall": false,
+    "artifactName": "BIMDT_ERP_Setup_x64.exe"
+  },
+  "portable": {
+    "artifactName": "BIMDT_ERP_Portable_x64.exe"
+  }
+}
